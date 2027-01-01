@@ -1,21 +1,23 @@
 ### Hi, I'm Ahmadi Hasan 👋
 
-Computer Science undergraduate at **Universitas Lambung Mangkurat**, focusing on **Artificial Intelligence, Data Engineering, and Embedded/IoT Systems**. Currently exploring Machine Learning, Edge AI, and low-level system optimization.
+Computer Science undergraduate at **Universitas Lambung Mangkurat**, focusing on **Artificial Intelligence, Data Engineering, and Software Development (Web & Mobile)**. Currently exploring Machine Learning, Edge AI, and low-level system optimization.
 
 ---
 
 #### 🛠️ Tech Stack
-* **Languages:** Python, C/C++, SQL, PHP, Java, JavaScript
+* **Languages:** Python, C/C++, Dart, PHP, SQL, Java, TypeScript
 * **AI & Data:** Scikit-learn, PyTorch, LangChain, Pandas, BeautifulSoup, Streamlit
-* **Hardware & IoT:** ESP32, ESP8266, Arduino, Raspberry Pi, Blynk, Flask
-* **Infrastructure & Tools:** PostgreSQL, MySQL, Docker, Git, GitHub Actions, Linux
+* **Web & Mobile:** Flutter, Laravel, CodeIgniter 4, Flask, REST API
+* **Hardware & IoT:** ESP32, ESP8266, Arduino, Raspberry Pi
+* **Infrastructure & Tools:** PostgreSQL, MySQL, SQLite, Docker, Git, GitHub Actions, Linux
 
 ---
 
 #### 🚀 Featured Projects
-* **[IoT Smart Mini-Market System](https://github.com/sannfor/iot-smart-minimarket):** Automated customer greeting and door control prototype built with ESP32, ultrasonic/IR/LDR sensors, servo motor, Flask, and Blynk.
-* **[E-Commerce Data Pipeline & Price Tracker](https://github.com/sannfor/ecommerce-data-pipeline):** Automated end-to-end ETL pipeline for daily web scraping and price monitoring using Python, SQLAlchemy, Neon PostgreSQL, and GitHub Actions.
-* **[IMDB Sentiment Analysis Web App](https://github.com/sannfor/sentiment-analysis-imdb-web):** End-to-end NLP classification web app trained on the IMDB 50K dataset using Logistic Regression and deployed with Streamlit.
+* **[E-Commerce Data Pipeline](https://github.com/Sannfor/ecommerce-data-pipeline):** Automated end-to-end ETL pipeline for daily web scraping and price monitoring using Python, SQLAlchemy, PostgreSQL, and GitHub Actions.
+* **[Analisis Film (Sentiment Analysis)](https://github.com/Sannfor/Analisis-Film):** Machine learning and NLP project for movie review sentiment classification built with Python.
+* **[TidurQu (PKM-KC 2027)](https://github.com/Sannfor/tidurqu):** Android mobile application built with Flutter for sleep quality screening and monitoring based on ISI and PSQI metrics.
+* **[PRIM App](https://github.com/Sannfor/prim-app):** Web-based platform for managing and aggregating digital subscriptions built with PHP.
 
 ---
 
